@@ -1,15 +1,15 @@
 import { useNavigate } from "react-router-dom";
+import { useState } from "react";
 // import socket from "./socket";
 import Button from "./components/button";
-// import { useState } from "react";
 
 function Home() {
   const navigate = useNavigate();
 
-  // const [gameCode, setGameCode] = useState("");
+  const [, setGameCode] = useState("");
 
   const handleCreateGame = (e: React.FormEvent<HTMLFormElement>) => {
-    // e.preventDefault();
+    e.preventDefault();
     // const form = e.currentTarget;
     // const formData = new FormData(form);
     // const players = formData.get("players") || 1;

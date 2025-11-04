@@ -1,4 +1,3 @@
-import type Player from "./constants/player";
 import Tilemap from "./components/tilemap";
 import { useState } from "react";
 import InformationWindow from "./components/information-window";

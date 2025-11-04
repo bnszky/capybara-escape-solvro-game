@@ -1,11 +1,9 @@
 import { useEffect, useState, useRef } from "react";
 import { useParams } from "react-router-dom";
-import Tilemap from "./components/tilemap";
 import type Player from "./constants/player";
 import socket from "./socket";
 import { useNavigate } from "react-router-dom";
 import Button from "./components/button";
-import KeyboardController from "./controllers/keyboard-controller";
 import SocketController from "./controllers/socket-controller";
 import type Controller from "./controllers/controller";
 import TilemapExtended from "./components/tilemap-extended";
@@ -20,7 +18,7 @@ function Game() {
   const [playerControllers, setPlayerControllers] = useState<Controller[]>([]);
   const playersRef = useRef(players);
   const [playersGameData, setPlayersGameData] = useState<Player[]>([]);
-  const [capybaraPosition, setCapybaraPosition] = useState<{
+  const [, setCapybaraPosition] = useState<{
     x: number;
     y: number;
   }>({ x: 0, y: 0 });
@@ -201,7 +199,7 @@ function Game() {
           numberOfPlayers={playersGameData.length}
           players={playersGameData}
           playerControllers={playerControllers}
-          playerId={socket.id}
+          playerId={socket.id ?? ""}
         />
       )}
     </div>

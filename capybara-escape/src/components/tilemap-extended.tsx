@@ -24,8 +24,8 @@ function TilemapExtended({
   playerId: string;
 }) {
   const [localPlayers, setLocalPlayers] = useState<Player[]>(players);
-  const [localTable, setLocalTable] = useState<number[][]>(initialTable);
-  const [playerSprites, setPlayerSprites] = useState<string[]>([
+  const [localTable] = useState<number[][]>(initialTable);
+  const [playerSprites] = useState<string[]>([
     allPlayerImages[0].front[0],
     allPlayerImages[1].front[0],
     allPlayerImages[2].front[0],
